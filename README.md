@@ -31,6 +31,8 @@ Input is synthetic and deterministic. Repeated inputs produce the same content-d
 ## Run with AWS Emulator
 See [Windows setup](docs/emulator.md). Install boto3 using `python -m pip install -r requirements.txt`. Only the explicit HTTPS loopback endpoint and emulator-generated credentials are accepted. Keep Docker ports bound to loopback. No real AWS credentials are needed.
 
+After publishing, run `python -m beautypulse.verify` to verify S3 artifacts and DynamoDB metadata; repeat the publish/verify cycle to check stable keys. See the Windows guide for the full acceptance test. This verification code has offline mock tests; emulator execution remains pending.
+
 ## Documentation
 - [Architecture and decisions](docs/architecture.md)
 - [Roadmap](docs/roadmap.md)
