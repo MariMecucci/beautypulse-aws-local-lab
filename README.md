@@ -1,6 +1,6 @@
 # BeautyPulse AWS Local Lab
 
-Local-first cloud data engineering project for a fictional beauty retailer. Built to demonstrate reproducible ingestion, data quality, Medallion architecture and AWS SDK integration without deploying paid cloud resources.
+Local-first cloud data engineering project for a fictional beauty retailer, with a planned expansion into fashion and K-culture commerce. Built to demonstrate reproducible ingestion, data quality, Medallion architecture and AWS SDK integration without deploying paid cloud resources.
 
 **Status:** runnable offline pipeline; AWS Emulator integration included but pending end-to-end validation.
 
@@ -34,6 +34,7 @@ See [Windows setup](docs/emulator.md). Install boto3 using `python -m pip instal
 After publishing, run `python -m beautypulse.verify` to verify S3 artifacts and DynamoDB metadata; repeat the publish/verify cycle to check stable keys. See the Windows guide for the full acceptance test. This verification code has offline mock tests; emulator execution remains pending.
 
 ## Documentation
+- [Fashion, beauty and K-culture business scope](docs/commerce-domain.md)
 - [Architecture and decisions](docs/architecture.md)
 - [Roadmap](docs/roadmap.md)
 - [AWS Emulator setup](docs/emulator.md)
